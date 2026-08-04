@@ -1,0 +1,12 @@
+Case_ID,Activity,Timestamp,Resource
+101,Submit leave request,8/1/2026 8:00,John Smith
+101,Evaluate request,8/1/2026 10:30,William Vance
+101,Record in database,8/2/2026 14:00,Ellen Radu
+101,Send final confirmation,8/2/2026 14:05,Automated System
+102,Submit leave request,8/1/2026 9:00,Mary Vance
+102,Evaluate request,8/1/2026 11:00,William Vance
+102,Send rejection email,8/1/2026 11:05,William Vance
+103,Submit leave request,8/1/2026 9:15,Daniel George
+103,Evaluate request,8/3/2026 9:00,William Vance
+103,Record in database,8/3/2026 16:30,Ellen Radu
+103,Send final confirmation,8/3/2026 16:35,Automated System

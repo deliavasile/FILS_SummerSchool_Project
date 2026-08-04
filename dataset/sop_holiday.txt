@@ -1,0 +1,9 @@
+Standard Operating Procedure: Leave Request and Approval
+
+1. The employee fills out and submits a leave request in the system.
+2. The direct manager receives and evaluates the request.
+3. The manager makes a decision:
+   - If approved: The request moves forward to HR.
+   - If rejected: The employee receives a rejection email, and the process ends.
+4. The HR department records the leave days in the central database.
+5. The system sends a final confirmation to the employee, and the process ends.
