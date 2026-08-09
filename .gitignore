@@ -18,3 +18,6 @@ Thumbs.db
 
 # Local model or server temporary logs
 *.log
+
+dataset/optimized_ir.json
+dataset/process_diagram.html

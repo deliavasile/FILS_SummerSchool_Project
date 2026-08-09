@@ -1,0 +1,57 @@
+{
+  "process_name": "Leave Request and Approval",
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Submit leave request",
+      "type": "StartEvent",
+      "role": "Employee"
+    },
+    {
+      "id": "2",
+      "name": "Evaluate request",
+      "type": "Task",
+      "role": "Manager"
+    },
+    {
+      "id": "3",
+      "name": "Automated approval (routine/recurrent leave)",
+      "type": "ExclusiveGateway",
+      "role": "System"
+    },
+    {
+      "id": "4",
+      "name": "Record in database",
+      "type": "Task",
+      "role": "HR"
+    },
+    {
+      "id": "5",
+      "name": "Send final confirmation",
+      "type": "EndEvent",
+      "role": "System"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "1",
+      "target_id": "2",
+      "condition": ""
+    },
+    {
+      "source_id": "2",
+      "target_id": "3",
+      "condition": "Is leave request routine/recurrent"
+    },
+    {
+      "source_id": "3",
+      "target_id": "4",
+      "condition": ""
+    },
+    {
+      "source_id": "2",
+      "target_id": "5",
+      "condition": ""
+    }
+  ]
+}
